@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>K Loupe — Doctor Scope 카탈로그</title>
+<title>K Loupe 카탈로그</title>
 <meta name="description" content="맞춤형 확대경 및 LED 조명 시스템 · VOL. 01–05">
 <meta name="theme-color" content="#eceef2">
 <!-- Open Graph / 카카오톡·SNS 링크 미리보기 (배포 시 og:image·twitter:image 를 https://도메인/og.jpg 절대 주소로 바꿔 주세요) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="K Loupe">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="K Loupe Doctor Scope 카탈로그">
+<meta property="og:title" content="K Loupe 카탈로그">
 <meta property="og:description" content="맞춤형 확대경 및 LED 조명 시스템 · VOL. 01–05">
 <meta property="og:url" content="https://diycs-cloud.github.io/k-loupe/">
 <meta property="og:image" content="https://diycs-cloud.github.io/k-loupe/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="K Loupe Doctor Scope — PRODUCT CATALOGUE VOL. 01 표지">
+<meta property="og:image:alt" content="K Loupe 카탈로그 — PRODUCT CATALOGUE VOL. 01 표지">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="K Loupe Doctor Scope 카탈로그">
+<meta name="twitter:title" content="K Loupe 카탈로그">
 <meta name="twitter:description" content="맞춤형 확대경 및 LED 조명 시스템 · VOL. 01–05">
 <meta name="twitter:image" content="https://diycs-cloud.github.io/k-loupe/og.jpg">
-<meta name="twitter:image:alt" content="K Loupe Doctor Scope — PRODUCT CATALOGUE VOL. 01 표지">
+<meta name="twitter:image:alt" content="K Loupe 카탈로그 — PRODUCT CATALOGUE VOL. 01 표지">
 <style>
 /* ============================================================
    K Loupe — Doctor Scope 카탈로그 플립북
@@ -61,30 +61,15 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
   background:radial-gradient(95% 72% at 50% 46%, rgba(255,255,255,0) 56%, rgba(15,17,22,.055) 100%);
 }
 
-/* ---------- 상단 브랜드 바 ---------- */
-.topbar{
-  position:relative; z-index:3; flex:0 0 auto;
-  display:flex; align-items:center; justify-content:space-between; gap:12px;
-  padding:12px 18px 6px;
+/* ---------- 무대 + 책 (상단 헤더 없음 · 여백 최소) ---------- */
+.stage{
+  position:relative; z-index:1; flex:1 1 auto; min-height:0;
+  display:flex; align-items:center; justify-content:center;
+  padding:4px 3px;
 }
-.brand{display:flex; align-items:center; gap:8px; min-width:0;}
-.brand__name{font-weight:800; font-size:18px; letter-spacing:-.02em; line-height:1; color:var(--brand-ink); white-space:nowrap;}
-.brand__rule{width:1px; height:11px; background:rgba(18,19,24,.28); flex:0 0 auto;}
-.brand__sub{font-size:10px; font-weight:600; letter-spacing:.18em; color:var(--ink-2); line-height:1; white-space:nowrap; transform:translateY(.5px);}
-.topmeta{display:flex; align-items:center; gap:12px; min-width:0; white-space:nowrap;}
-.topmeta__cat{display:none; font-size:10px; letter-spacing:.18em; color:var(--ink-3); font-weight:500;}
-.vol-short{font-size:10.5px; font-weight:600; letter-spacing:.16em; color:var(--ink-2);}
-.vol-long{display:none; font-size:10.5px; font-weight:600; letter-spacing:.14em; color:var(--ink-2); text-transform:uppercase; overflow:hidden; text-overflow:ellipsis;}
 @media (min-width:780px){
-  .topbar{padding:16px 30px 8px;}
-  .brand__name{font-size:20px;}
-  .topmeta__cat{display:inline;}
-  .vol-short{display:none;}
-  .vol-long{display:inline;}
+  .stage{padding:4px;}
 }
-
-/* ---------- 무대 + 책 ---------- */
-.stage{position:relative; z-index:1; flex:1 1 auto; min-height:0; display:flex; align-items:center; justify-content:center;}
 #book{flex:0 0 auto; margin:0 auto; position:relative; opacity:0; transition:opacity .4s ease;}
 #book.is-ready{opacity:1;}
 
@@ -135,10 +120,10 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
 .controls{
   position:relative; z-index:3; flex:0 0 auto;
   display:flex; justify-content:center; align-items:center;
-  padding:8px 12px calc(12px + env(safe-area-inset-bottom,0px));
+  padding:2px 8px calc(4px + env(safe-area-inset-bottom,0px));
 }
 .controlbar{
-  display:inline-flex; align-items:center; gap:2px; padding:5px; max-width:100%;
+  display:inline-flex; align-items:center; gap:2px; padding:3px; max-width:100%;
   border-radius:999px; background:var(--glass);
   border:1px solid rgba(18,19,24,.08);
   box-shadow:0 12px 32px -14px rgba(18,19,24,.35), 0 1px 0 rgba(255,255,255,.85) inset, 0 0 0 .5px rgba(255,255,255,.4);
@@ -248,21 +233,6 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
 </head>
 <body>
 <div class="app">
-  <header class="topbar">
-    <div class="brand" aria-label="K Loupe Doctor Scope">
-      <span class="brand__name">K Loupe</span>
-      <span class="brand__rule" aria-hidden="true"></span>
-      <span class="brand__sub">DOCTOR SCOPE</span>
-    </div>
-    <div class="topmeta">
-      <span class="topmeta__cat" aria-hidden="true">PRODUCT CATALOGUE</span>
-      <span class="topmeta__vol">
-        <span id="volShort" class="vol-short">VOL. 01</span>
-        <span id="volLong" class="vol-long">VOL. 01 — Product Catalogue</span>
-      </span>
-    </div>
-  </header>
-
   <main class="stage" id="stage">
     <div id="book" class="book" aria-label="K Loupe Doctor Scope 카탈로그 — 5쪽 플립북">
       <div class="page" data-density="hard">
@@ -398,8 +368,6 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
   var pageImgs = pageEls.map(function (p) { return $('img', p); });
 
   var counterEl = $('#counter');
-  var volShortEl = $('#volShort');
-  var volLongEl = $('#volLong');
   var prevBtn = $('#prevBtn');
   var nextBtn = $('#nextBtn');
   var zoomBtn = $('#zoomBtn');
@@ -416,15 +384,17 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
   function computeLayout() {
     var sw = stageEl.clientWidth;
     var sh = stageEl.clientHeight;
+    /* .stage CSS padding과 동일한 최소 여백만 뺀다 (모바일 좌우 3px·상하 4px / PC 4px) */
     var compact = sw < 700;
-    var padX = compact ? 12 : 48;
-    var padY = compact ? 6 : 26;
+    var padX = compact ? 3 : 4;
+    var padY = 4;
     var aw = Math.max(120, sw - padX * 2);
     var ah = Math.max(120, sh - padY * 2);
-    var spreadW = Math.min(aw, ah * RATIO * 2, 1520);
-    var singleW = Math.min(aw, ah * RATIO, 620);
+    /* 여유 마진 0 · 상한 없이 A4 비율(1448:2048) 그대로 가능한 최대 크기 */
+    var spreadW = Math.min(aw, ah * RATIO * 2);
+    var singleW = Math.min(aw, ah * RATIO);
     var spread = (aw / ah) >= 1.12 && spreadW >= 660 && ah >= 360;
-    return { spread: spread, w: Math.max(120, Math.round(spread ? spreadW : singleW)) };
+    return { spread: spread, w: Math.max(120, Math.floor(spread ? spreadW : singleW)) };
   }
 
   function layoutBook() {
@@ -436,7 +406,9 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
     bookEl.classList.toggle('is-spread', L.spread);
     if (pageFlip) {
       var s = pageFlip.getSettings();
-      s.minWidth = L.spread ? 120 : 400;   // spread: 임계 240px / portrait: 임계 800px
+      /* StPageFlip은 blockWidth < 2×minWidth 일 때만 portrait → 단면 모드에서는 항상 성립하도록 */
+      s.minWidth = L.spread ? 120 : Math.ceil(L.w / 2) + 1;
+      s._portrait = !L.spread;
       pageFlip.update();
       // 전 페이지(1~5쪽) 하드커버 고정 — 모바일·PC 모두 동일한 3D 책장 넘김
       var pc = pageFlip.getPageCollection && pageFlip.getPageCollection();
@@ -471,7 +443,7 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
   FlatFlip.prototype.getOrientation = function () { return this.orient; };
   FlatFlip.prototype._spreads = function () {
     var n = this.pages.length, out = [], i;
-    if (this.setting.minWidth >= 300) {
+    if (this.setting._portrait) {
       for (i = 0; i < n; i++) out.push([i]);
       return out;
     }
@@ -497,7 +469,7 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
   FlatFlip.prototype.render = function (animate, dir) {
     var sp = this._spreads();
     var cur = sp[this._spreadIndex()] || [0];
-    this.orient = this.setting.minWidth >= 300 ? 'portrait' : 'landscape';
+    this.orient = this.setting._portrait ? 'portrait' : 'landscape';
     this.view.innerHTML = '';
     this.view.classList.toggle('is-single', cur.length === 1);
     this.view.classList.toggle('is-spread', cur.length === 2);
@@ -559,8 +531,6 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
     }
     counterEl.textContent = text;
     var p = PAGES[Math.min(idx, N - 1)];
-    volShortEl.textContent = p.vol;
-    volLongEl.textContent = p.vol + ' — ' + p.title;
     prevBtn.disabled = idx <= 0;
     nextBtn.disabled = spread ? (idx >= N - 2) : (idx >= N - 1);
     zoomBtn.setAttribute('aria-label', p.vol + ' ' + p.title + ' 확대 보기');
@@ -572,9 +542,10 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
     var settings = {
       size: 'stretch',
       width: 724, height: 1024,
-      minWidth: L.spread ? 120 : 400,
-      maxWidth: 800,
-      minHeight: 100, maxHeight: 1200,
+      minWidth: L.spread ? 120 : Math.ceil(L.w / 2) + 1,
+      _portrait: !L.spread,
+      maxWidth: 2000,
+      minHeight: 100, maxHeight: 2400,
       drawShadow: true,
       flippingTime: 550,
       usePortrait: true,
