@@ -438,6 +438,12 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
       var s = pageFlip.getSettings();
       s.minWidth = L.spread ? 120 : 400;   // spread: 임계 240px / portrait: 임계 800px
       pageFlip.update();
+      // 모바일/단면 보기에서는 표지(1쪽)도 2~5쪽과 똑같은 soft 종이로 넘어가게 한다
+      // (showCover가 1쪽을 hard로 바꿔 놓기 때문)
+      var pc = pageFlip.getPageCollection && pageFlip.getPageCollection();
+      if (pc && pc.getPages && !L.spread) {
+        pc.getPages().forEach(function (p) { if (p.getDensity() !== 'soft') p.setDensity('soft'); });
+      }
     }
     return L;
   }
@@ -576,8 +582,7 @@ button:focus-visible{outline:2px solid rgba(18,19,24,.55); outline-offset:2px;}
       startZIndex: 0,
       autoSize: true,
       maxShadowOpacity: 0.32,
-      // 표지 양장(hard) 커버는 데스크톱 펼침 볼 때만. 모바일 단면 보기에서는 1~5쪽 모두 같은 부드러운 종이(soft)
-      showCover: L.spread,
+      showCover: true,
       mobileScrollSupport: false,
       swipeDistance: 10,
       clickEventForward: true,
